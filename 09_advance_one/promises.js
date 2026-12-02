@@ -51,8 +51,6 @@ const promiseFour = new Promise(function(resolve, reject){
     console.log(error);
 }).finally(() => console.log("The promise is either resolved or rejected"))
 
-
-
 const promiseFive = new Promise(function(resolve, reject){
     setTimeout(function(){
         let error = true
